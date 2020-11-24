@@ -1,3 +1,3 @@
-* test
-* abab
-* ba
+*   test
+*   abab
+*   ba
