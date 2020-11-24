@@ -1,5 +1,5 @@
 * Développement terminé 
-* Relecture du cahier des charges pour éviter les oublis 
+    * Relecture du cahier des charges pour éviter les oublis 
 * Locks (popups et action des tables)
 * UserActionLogs (save popups et actions des tables)
 * Rôles 
