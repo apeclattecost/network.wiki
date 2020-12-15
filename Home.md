@@ -2,6 +2,8 @@
 
 [Returns](Processus) information about [surfing](DOD) conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
 
+![](https://user-images.githubusercontent.com/74962829/102207274-229f9180-3ece-11eb-9a84-f072db786485.png)
+
 `{beachId}` refers to the ID fo`r the beach you wan`t to look up. All Beach ID codes are available from our site.
 
 ## Endpoint definition
