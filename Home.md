@@ -1,23 +1,23 @@
 # surfreport/{beachId}
 
-Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
+Returns information about [surfing](DOD) conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
 
-`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
+`{beachId}` refers to the ID fo`r the beach you wan`t to look up. All Beach ID codes are available from our site.
 
 ## Endpoint definition
 
-`surfreport/{beachId}`
+\`surfreport/{beachId}\`\`\`\`\`
 
 ## HTTP method
 
-<span class="label label-primary">GET</span>
+GET
 
 ## Parameters
 
 | Parameter | Description | Data Type |
-|-----------|------|----------|
-| days | *Optional*. The number of days to include in the response. Default is 3. | integer |
-| time | *Optional*. If you include the time, then only the current hour will be returned in the response.| integer. Unix format (ms since 1970) in UTC. |
+| --- | --- | --- |
+| days | _Optional_. The number of days to include in the response. Default is 3. | integer |
+| time | _Optional_. If you include the time, then only the current hour will be returned in the response. | integer. Unix format (ms since 1970) in UTC. |
 
 ## Sample request
 
@@ -65,14 +65,14 @@ curl -I -X GET
 
 The following table describes each item in the response.
 
-|Response item | Description |
-|----------|------------|
+| Response item | Description |
+| --- | --- |
 | **beach** | The beach you selected based on the beach ID in the request. The beach name is the official name as described in the National Park Service Geodatabase. |
 | **{day}** | The day of the week selected. A maximum of 3 days gets returned in the response. |
 | **{time}** | The time for the conditions. This item is included only if you include a time parameter in the request. |
 | **{day}/{time}/tide** | The level of tide at the beach for a specific day and time. Tide is the distance inland that the water rises to, and can be a positive or negative number. When the tide is out, the number is negative. When the tide is in, the number is positive. The 0 point reflects the line when the tide is neither going in nor out but is in transition between the two states. |
 | **{day}/{time}/wind** | The wind speed at the beach, measured in knots per hour or kilometers per hour depending on the units you specify. Wind affects the surf height and general wave conditions. Wind speeds of more than 15 knots per hour make surf conditions undesirable because the wind creates white caps and choppy waters. |
-| **{day}/{time}/watertemp** | The temperature of the water, returned in Fahrenheit or Celsius depending upon the units you specify. Water temperatures below 70 F usually require you to wear a wetsuit. With temperatures below 60, you will need at least a 3mm wetsuit and preferably booties to stay warm.|
+| **{day}/{time}/watertemp** | The temperature of the water, returned in Fahrenheit or Celsius depending upon the units you specify. Water temperatures below 70 F usually require you to wear a wetsuit. With temperatures below 60, you will need at least a 3mm wetsuit and preferably booties to stay warm. |
 | **{day}/{time}/surfheight** | The height of the waves, returned in either feet or centimeters depending on the units you specify. A surf height of 3 feet is the minimum size needed for surfing. If the surf height exceeds 10 feet, it is not safe to surf. |
 | **{day}/{time}/recommendation** | An overall recommendation based on a combination of the various factors (wind, watertemp, surfheight). Three responses are possible: (1) "Go surfing!", (2) "Surfing conditions are okay, not great," and (3) "Not a good day for surfing." Each of the three factors is scored with a maximum of 33.33 points, depending on the ideal for each element. The three elements are combined to form a percentage. 0% to 59% yields response 3, 60% - 80% and below yields response 2, and 81% to 100% yields response 1. |
 
@@ -81,7 +81,7 @@ The following table describes each item in the response.
 The following table lists the status and error codes related to this request.
 
 | Status code | Meaning |
-|--------|----------|
+| --- | --- |
 | 200 | Successful response |
 | 400 | Bad request -- one or more of the parameters was rejected. |
 | 4112 | The beach ID was not found in the lookup. |
