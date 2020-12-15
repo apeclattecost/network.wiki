@@ -1,6 +1,6 @@
 # surfreport/{beachId}
 
-Returns information about [surfing](DOD) conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
+[Returns](Processus) information about [surfing](DOD) conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
 
 `{beachId}` refers to the ID fo`r the beach you wan`t to look up. All Beach ID codes are available from our site.
 
