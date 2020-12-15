@@ -10,7 +10,7 @@
 
 \`surfreport/{beachId}\`\`\`\`\`
 
-## HTTP method
+## HTTP methoda
 
 GET
 
